@@ -110,15 +110,15 @@
             <p class="modal-text" data-i18n="rule1">Guess the secret code with unique numbers. After each guess, the color shows how close you are:</p>
             <div class="legend">
                 <div class="legend-item">
-                    <div class="legend-box" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);">5</div>
+                    <div class="legend-box correct">5</div>
                     <span data-i18n="correct">Correct number, correct position</span>
                 </div>
                 <div class="legend-item">
-                    <div class="legend-box" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);">3</div>
+                    <div class="legend-box present">3</div>
                     <span data-i18n="present">Correct number, wrong position</span>
                 </div>
                 <div class="legend-item">
-                    <div class="legend-box" style="background: linear-gradient(135deg, #6b7280 0%, #4b5563 100%);">7</div>
+                    <div class="legend-box absent">7</div>
                     <span data-i18n="absent">Number not in code</span>
                 </div>
             </div>
@@ -159,7 +159,7 @@
         <div class="modal-title" data-i18n="confirmback">Ești sigur?</div>
         <p class="modal-text" data-i18n="confirmbacktext">Vrei să ieși din joc?</p>
         <div style="display: flex; gap: 12px; margin-top: 24px;">
-            <button class="modal-close" id="confirmBackYes" data-i18n="yes" style="background: #ef4444;">Da</button>
+            <button class="modal-close" id="confirmBackYes" data-i18n="yes" style="background: #fff; color: #121213; border: 2px solid #121213;">Da</button>
             <button class="modal-close" id="confirmBackNo" data-i18n="no">Nu</button>
         </div>
     </div>
