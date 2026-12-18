@@ -368,11 +368,11 @@ function updateHistoryDisplay() {
             cell.textContent = num;
             
             if (item.feedback[idx] === 'correct') {
-                cell.style.background = 'linear-gradient(135deg, #10b981 0%, #059669 100%)';
+                cell.style.background = '#6aaa64';
             } else if (item.feedback[idx] === 'present') {
-                cell.style.background = 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)';
+                cell.style.background = '#c9b458';
             } else {
-                cell.style.background = 'linear-gradient(135deg, #6b7280 0%, #4b5563 100%)';
+                cell.style.background = '#787c7e';
             }
             
             historyItem.appendChild(cell);
