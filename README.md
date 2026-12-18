@@ -35,4 +35,4 @@ Responsive Design - Works on desktop, tablet, and mobile
 Language is saved to localStorage and persists across sessions.
 
 # How to open
-Try it directly in your browser - open deployments and access the last link or go directly here https://codeguess-game.vercel.app/
+Try it directly in your browser - open deployments and access the last link or go directly here [CodeGuess](https://codeguess-game.vercel.app/)
